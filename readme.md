@@ -259,4 +259,4 @@ Authorization: Bearer <JWT>
 
 ## 👨‍💻 Author
 
-Built by Mousam Pandey
+Built by Vibhav Pandey (mousam)
